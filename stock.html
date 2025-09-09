@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stock Portfolio Manager</title>
+</head>
+<body>
+    <h1>Stock Portfolio Manager</h1>
+
+    <h2>Add Stock</h2>
+    Name: <input id="name" type="text">
+    Quantity: <input id="quantity" type="number">
+    Buy Price: <input id="buyPrice" type="number">
+    Current Price: <input id="currentPrice" type="number">
+    <button onclick="addStock()">Add Stock</button>
+
+    <h2>Portfolio</h2>
+    <table border="1" id="stockTable">
+        <tr>
+            <th>Name</th><th>Quantity</th><th>Buy Price</th><th>Current Price</th><th>Profit/Loss</th>
+        </tr>
+    </table>
+
+    <h2>Summary</h2>
+    <button onclick="showSummary()">Show Summary</button>
+    <pre id="summary"></pre>
+
+    <script src="app.js"></script>
+</body>
+</html>
